@@ -1,0 +1,18 @@
+{
+    "PatientName": "GuoChaohui",
+    "PatientID": "P20250972",
+    "AccessionNumber": "P20250972",
+    "Age": "55",
+    "Gender": "Female",
+    "Weight": "57",
+    "Height": "160",
+    "BloodGlucoseLevels": "5.9",
+    "Nuclide": "F18",
+    "Tracer": "FDG",
+    "FullDoseTime": "09:04",
+    "FullDose": "7.2",
+    "InjectionTime": "09:07",
+    "EmptyDose": "0.27",
+	"EmptyDoseTime": "09:08"
+    "InjectionDate": "2025/05/26"
+}
